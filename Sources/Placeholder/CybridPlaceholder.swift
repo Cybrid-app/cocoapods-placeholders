@@ -1,3 +1,3 @@
 public enum CybridPlaceholder {
-    public static let notice = "Placeholder. Install Cybrid's Swift clients from github.com/Cybrid-app/cybrid-podspecs."
+    public static let notice = "Placeholder. Cybrid's Swift clients are deprecated and no longer published."
 }
